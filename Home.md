@@ -1,1 +1,1 @@
-Welcome to the documentation wiki!
+- [Vision](https://github.com/tinkoff-trade-strategies-checking/documentation/wiki/Vision)
