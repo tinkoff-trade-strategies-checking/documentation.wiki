@@ -1,1 +1,2 @@
 - [Vision](https://github.com/tinkoff-trade-strategies-checking/documentation/wiki/Vision)
+- [Глоссарий](https://github.com/tinkoff-trade-strategies-checking/documentation/wiki/%D0%93%D0%BB%D0%BE%D1%81%D1%81%D0%B0%D1%80%D0%B8%D0%B9)
